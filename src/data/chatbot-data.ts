@@ -184,6 +184,15 @@ export const projects: Project[] = [
       "E-commerce platform focused on accessibility and mobility products.",
   },
   {
+    title: "Portfolio (HTML/CSS/JS)",
+    description:
+      "Personal portfolio website built with plain HTML, CSS, and JavaScript, showcasing projects and skills with a clean, responsive design.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://rongdhonujp.vercel.app/",
+    highlights:
+      "Hand-coded portfolio site built with vanilla web technologies and a responsive layout.",
+  },
+  {
     title: "Okra Derby",
     description:
       "Okra restaurant website with online ordering system, menu browsing, and reservation features.",
@@ -481,6 +490,6 @@ Technologies: ${experience.technologies.join(", ")}
 SKILLS:
 ${skillsList}
 
-PROJECTS (24 total):
+PROJECTS (25 total):
 ${projectsList}`;
 }

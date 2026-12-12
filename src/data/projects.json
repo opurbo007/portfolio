@@ -1,0 +1,194 @@
+[
+  {
+    "_id": 1,
+    "name": "Techys Retail & IT",
+    "description": "Professional retail and IT services website for Techys, featuring a modern landing page, service showcases, and responsive design.",
+    "git": "",
+    "live": "https://www.mytechys.co.uk/retail",
+    "imagePath": "/temp/project25.png",
+    "isPrivate": true
+  },
+  {
+    "_id": 2,
+    "name": "Wheelline",
+    "description": "Wheelchair accessories and mobility solutions e-commerce website with product catalog and responsive layout.",
+    "git": "",
+    "live": "https://www.wheelline.co.uk/",
+    "imagePath": "/temp/project24.png",
+    "isPrivate": true
+  },
+  {
+    "_id": 3,
+    "name": "Portfolio",
+    "description": "HTML CSS JS",
+    "git": "",
+    "live": "https://rongdhonujp.vercel.app/",
+    "imagePath": "/temp/project26.png"
+  },
+  {
+    "_id": 4,
+    "name": "Bond Wallet",
+    "description": "Prize bond list and checker app. Users can search, filter, and check prize bond results against winning numbers.",
+    "git": "https://github.com/opurbo007/prize-bond-checker",
+    "live": "https://bondwallet.vercel.app",
+    "imagePath": "/temp/project17.png"
+  },
+  {
+    "_id": 5,
+    "name": "Remote Office Manager",
+    "description": "Remote office management application for tracking tasks, team members, and office operations.",
+    "git": "https://github.com/opurbo007/remote-office-manager",
+    "imagePath": "/temp/project16.png"
+  },
+  {
+    "_id": 6,
+    "name": "Daily Task",
+    "description": "Advanced personal task manager with categories, priorities, due dates, and productivity tracking.",
+    "git": "https://github.com/opurbo007/daily-task",
+    "liveUrl": "https://justdoeverything.vercel.app/",
+    "imagePath": "/temp/project15.png"
+  },
+  {
+    "_id": 7,
+    "name": "Finance Tracker",
+    "description": "Personal finance tracker with PWA support for offline usage. Track expenses, income, budgets, and financial goals.",
+    "git": "https://github.com/opurbo007/finance-tracker",
+    "liveUrl": "https://trackerfi.vercel.app/",
+    "imagePath": "/temp/project20.png"
+  },
+  {
+    "_id": 8,
+    "name": "Website Speed Tester",
+    "description": "Desktop tool for testing and analyzing website loading speeds, performance metrics, and optimization suggestions.",
+    "git": "https://github.com/opurbo007/security-scanner",
+    "imagePath": "/temp/project21.png"
+  },
+  {
+    "_id": 9,
+    "name": "me&u (Cook together)",
+    "description": "Video calling platform where users can cook together with shared recipes and real-time video interaction.",
+    "git": "https://github.com/opurbo007/recipe_video",
+    "liveUrl": "https://me-and-u.vercel.app/",
+    "imagePath": "/temp/project22.png"
+  },
+  {
+    "_id": 10,
+    "name": "Drive Academy",
+    "description": "Attendance management system for driving schools with PWA support, student tracking, and schedule management.",
+    "git": "https://github.com/opurbo007/drive-academy",
+    "liveUrl": "https://ttc19.vercel.app/",
+    "imagePath": "/temp/project18.png"
+  },
+  {
+    "_id": 11,
+    "name": "Portfolio",
+    "description": "Personal portfolio website built with Next.js, featuring project showcases, skills section, and contact form.",
+    "repoUrl": "https://github.com/opurbo007/portfolio",
+    "liveUrl": "https://portfolio-theta-hazel-45.vercel.app/",
+    "imagePath": "/temp/project1.png"
+  },
+  {
+    "_id": 12,
+    "name": "ShowBox",
+    "description": "Movie and TV show discovery app with search, trending content, detailed info, and TMDB API integration.",
+    "git": "https://github.com/opurbo007/showbox",
+    "liveUrl": "https://showbox-two.vercel.app/",
+    "imagePath": "/temp/project13.png"
+  },
+  {
+    "_id": 13,
+    "name": "Qoo-Media",
+    "description": "YouTube-like streaming app with video search, channel browsing, and content discovery using RapidAPI.",
+    "git": "https://github.com/opurbo007/Qoo-media/",
+    "liveUrl": "https://qoo-media.vercel.app/",
+    "imagePath": "/temp/project2.png"
+  },
+  {
+    "_id": 14,
+    "name": "Weather App",
+    "description": "Real-time weather application with city search, forecasts, and dynamic weather-based backgrounds.",
+    "git": "https://github.com/opurbo007/Weather-With-VUE-JS",
+    "liveUrl": "https://weather000.netlify.app/",
+    "imagePath": "/temp/project3.png"
+  },
+  {
+    "_id": 15,
+    "name": "Routine Management",
+    "description": "Academic routine scheduler with PDF export, email notifications, and role-based access control.",
+    "git": "https://github.com/opurbo007/Routine",
+    "imagePath": "/temp/project5.png"
+  },
+  {
+    "_id": 16,
+    "name": "Haven Store",
+    "description": "Full-stack e-commerce platform with Sanity CMS for content management and Stripe for payments.",
+    "git": "https://github.com/opurbo007/havenstore",
+    "imagePath": "/temp/project6.png"
+  },
+  {
+    "_id": 17,
+    "name": "EventX",
+    "description": "Event discovery and management platform for finding, creating, and managing events.",
+    "git": "https://github.com/opurbo007/eventx",
+    "liveUrl": "https://eventx-zeta.vercel.app/",
+    "imagePath": "/temp/project14.png"
+  },
+  {
+    "_id": 18,
+    "name": "Leisure Life",
+    "description": "Tour and travel website with destination showcases, booking inquiries, and travel content.",
+    "git": "https://github.com/opurbo007/tour_website",
+    "imagePath": "/temp/project4.png"
+  },
+  {
+    "_id": 19,
+    "name": "Amar Fosol",
+    "description": "Agriculture marketplace connecting farmers directly with buyers for fresh produce.",
+    "git": "https://github.com/opurbo007/farmar",
+    "imagePath": "/temp/project8.png"
+  },
+  {
+    "_id": 20,
+    "name": "Pure Fashion",
+    "description": "E-commerce fashion site with product catalog, shopping cart, and order management system.",
+    "git": "https://github.com/opurbo007/pure_fashion-an-e-commerce-website-",
+    "imagePath": "/temp/project9.png"
+  },
+  {
+    "_id": 21,
+    "name": "Student Portal",
+    "description": "Student management system with authentication, grade tracking, and admin dashboard.",
+    "git": "https://github.com/opurbo007/student_panal",
+    "imagePath": "/temp/project10.png"
+  },
+  {
+    "_id": 22,
+    "name": "Be Green",
+    "description": "Nursery management system with product listings, admin panel, and inventory management.",
+    "git": "https://github.com/opurbo007/Nursary-Management",
+    "imagePath": "/temp/project11.png"
+  },
+  {
+    "_id": 23,
+    "name": "Tea Station",
+    "description": "Responsive landing page for a tea shop with modern CSS animations and clean design.",
+    "git": "https://github.com/opurbo007/Project-I-Tea-Station-",
+    "imagePath": "/temp/project7.png"
+  },
+  {
+    "_id": 24,
+    "name": "Tom & Jerry Game",
+    "description": "Fun browser-based game built with vanilla JavaScript, featuring character animations and game mechanics.",
+    "git": "https://github.com/opurbo007/Tom-Jerry-Game",
+    "imagePath": "/temp/project12.png"
+  },
+  {
+    "_id": 25,
+    "name": "Okra Derby",
+    "description": "Okra restaurant website with online ordering system, menu browsing, and reservation features.",
+    "git": "",
+    "live": "",
+    "imagePath": "/temp/project23.png",
+    "isPrivate": true
+  }
+]
