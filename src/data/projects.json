@@ -19,8 +19,8 @@
   },
   {
     "_id": 3,
-    "name": "Portfolio",
-    "description": "HTML CSS JS",
+    "name": "Rongdhonu",
+    "description": "Next.js TypeScript Tailwind AI Agent Photography Wedding",
     "git": "",
     "live": "https://rongdhonujp.vercel.app/",
     "imagePath": "/temp/project26.png"

@@ -184,13 +184,13 @@ export const projects: Project[] = [
       "E-commerce platform focused on accessibility and mobility products.",
   },
   {
-    title: "Portfolio (HTML/CSS/JS)",
+    title: "Rongdhonu",
     description:
-      "Personal portfolio website built with plain HTML, CSS, and JavaScript, showcasing projects and skills with a clean, responsive design.",
-    tech: ["HTML", "CSS", "JavaScript"],
+      "Photography and wedding website built with Next.js and an AI agent, showcasing portfolios, gallery, and booking enquiries.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "AI Agent"],
     liveUrl: "https://rongdhonujp.vercel.app/",
     highlights:
-      "Hand-coded portfolio site built with vanilla web technologies and a responsive layout.",
+      "Wedding photography site powered by Next.js with an AI agent assistant and modern responsive design.",
   },
   {
     title: "Okra Derby",
