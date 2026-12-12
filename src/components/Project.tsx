@@ -201,6 +201,14 @@ const allProjects: ProjectType[] = [
     git: "https://github.com/opurbo007/Tom-Jerry-Game",
     imagePath: "/temp/project12.png",
   },
+  {
+    _id: 25,
+    name: "Portfolio",
+    description: "HTML CSS JS",
+    git: "",
+    live: "https://rongdhonujp.vercel.app/",
+    imagePath: "/temp/project26.png",
+  },
 ];
 
 const INITIAL_COUNT = 3;
